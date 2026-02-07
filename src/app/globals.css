@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  /* ===== BRAND COLORS ===== */
+  --color-brand-beige: #F8F5F2;
+  --color-brand-black: #000000;
+
+  /* ===== Dark shades (mapped to brand black) ===== */
+  --color-dark-900: #000000;
+  --color-dark-700: #4b4b4b;
+  --color-dark-500: #8a8a8a;
+
+  /* ===== Light shades (based on beige) ===== */
+  --color-light-100: #ffffff;
+  --color-light-200: #F8F5F2; /* brand beige */
+  --color-light-300: #ece8e4;
+  --color-light-400: #d6d2ce;
+
+  /* ===== Supporting colors (keep for now) ===== */
+  --color-green: #007d48;
+  --color-red: #d33918;
+  --color-orange: #d37918;
+
+  /* ===== Font family ===== */
+  --font-jost: "Jost", sans-serif;
+
+  /* ===== Heading sizes ===== */
+  --text-heading-1: 72px;
+  --text-heading-1--line-height: 78px;
+  --text-heading-1--font-weight: 700;
+
+  --text-heading-2: 56px;
+  --text-heading-2--line-height: 60px;
+  --text-heading-2--font-weight: 700;
+
+  --text-heading-3: 24px;
+  --text-heading-3--line-height: 30px;
+  --text-heading-3--font-weight: 500;
+
+  /* ===== Lead ===== */
+  --text-lead: 20px;
+  --text-lead--line-height: 28px;
+  --text-lead--font-weight: 500;
+
+  /* ===== Body ===== */
+  --text-body: 16px;
+  --text-body--line-height: 24px;
+  --text-body--font-weight: 400;
+
+  --text-body-medium: 16px;
+  --text-body-medium--line-height: 24px;
+  --text-body-medium--font-weight: 500;
+
+  /* ===== Caption ===== */
+  --text-caption: 14px;
+  --text-caption--line-height: 20px;
+  --text-caption--font-weight: 500;
+
+  /* ===== Footnote ===== */
+  --text-footnote: 12px;
+  --text-footnote--line-height: 18px;
+  --text-footnote--font-weight: 400;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.25s ease-out;
+}
